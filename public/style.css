@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, green, purple);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+}
+
+button {
+    padding: 10px 20px;
+    background: yellow;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
